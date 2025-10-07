@@ -13,7 +13,7 @@ namespace RockPaperScissors
         {
             PlayRound(Choice.Rock);
         }
-
+        //
         private void button2_Click(object sender, EventArgs e)
         {
             PlayRound(Choice.Paper);
