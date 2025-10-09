@@ -66,6 +66,7 @@ private string _customChoice1;
 
     private string GetResult(string player, string computer)
     {
+        //
         if (player == computer)
             return "Draw";
 
