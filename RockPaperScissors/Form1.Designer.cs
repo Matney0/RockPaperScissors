@@ -35,13 +35,16 @@
             button3 = new Button();
             button4 = new Button();
             listBox1 = new ListBox();
+            button5 = new Button();
+            button6 = new Button();
+            button7 = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(539, 88);
+            pictureBox1.Location = new Point(534, 60);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(169, 154);
             pictureBox1.TabIndex = 0;
@@ -49,7 +52,7 @@
             // 
             // pictureBox2
             // 
-            pictureBox2.Location = new Point(219, 88);
+            pictureBox2.Location = new Point(214, 60);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(169, 154);
             pictureBox2.TabIndex = 1;
@@ -58,7 +61,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(93, 88);
+            button1.Location = new Point(95, 40);
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 2;
@@ -68,7 +71,7 @@
             // 
             // button2
             // 
-            button2.Location = new Point(93, 133);
+            button2.Location = new Point(95, 69);
             button2.Name = "button2";
             button2.Size = new Size(75, 23);
             button2.TabIndex = 3;
@@ -78,7 +81,7 @@
             // 
             // button3
             // 
-            button3.Location = new Point(93, 177);
+            button3.Location = new Point(95, 110);
             button3.Name = "button3";
             button3.Size = new Size(75, 23);
             button3.TabIndex = 4;
@@ -100,17 +103,50 @@
             // 
             listBox1.FormattingEnabled = true;
             listBox1.ItemHeight = 15;
-            listBox1.Location = new Point(12, 279);
+            listBox1.Location = new Point(12, 326);
             listBox1.Name = "listBox1";
             listBox1.Size = new Size(120, 94);
             listBox1.TabIndex = 6;
             listBox1.SelectedIndexChanged += listBox1_SelectedIndexChanged_1;
+            // 
+            // button5
+            // 
+            button5.Location = new Point(12, 283);
+            button5.Name = "button5";
+            button5.Size = new Size(120, 23);
+            button5.TabIndex = 7;
+            button5.Text = "Add choices";
+            button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
+            // 
+            // button6
+            // 
+            button6.Location = new Point(95, 153);
+            button6.Name = "button6";
+            button6.Size = new Size(75, 23);
+            button6.TabIndex = 8;
+            button6.Text = "New choice";
+            button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
+            // 
+            // button7
+            // 
+            button7.Location = new Point(95, 191);
+            button7.Name = "button7";
+            button7.Size = new Size(75, 23);
+            button7.TabIndex = 9;
+            button7.Text = "New choice";
+            button7.UseVisualStyleBackColor = true;
+            button7.Click += button7_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(button7);
+            Controls.Add(button6);
+            Controls.Add(button5);
             Controls.Add(listBox1);
             Controls.Add(button4);
             Controls.Add(button3);
@@ -134,5 +170,8 @@
         private Button button3;
         private Button button4;
         private ListBox listBox1;
+        private Button button5;
+        private Button button6;
+        private Button button7;
     }
 }
